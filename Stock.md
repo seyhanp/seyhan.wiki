@@ -20,6 +20,7 @@ Barcode values you will define must be unique, a barcode which is used for anoth
 * _Unit No_ : You can use this when you need to use a different unit value when this barcode is read in Stock receipts.
 
 In order to understand better the Barcode table, let's assume that we define a new stock card and the followings are the values we input:
+
     Code : 001
     Name : Biscuit
     Barcode : 123
@@ -29,7 +30,7 @@ In order to understand better the Barcode table, let's assume that we define a n
         Barcode : 1231, Prefix  : Strawberry, Unit : 1
         Barcode : 1232, Postfix : Special offer, Unit : 2
 
-In this way, we have assigned three barcodes for a stock. If we would like to search this stock in stock receipts or invoices by using these three barcodes, tablolara the result would be like that
+In this way, we have assigned three barcodes for a stock. If we would like to search this stock in stock receipts or invoices by using these three barcodes, the result would be like the followings
 
     if barcode is 123;
     Name : Biscuit, Unit : Package
@@ -43,40 +44,40 @@ In this way, we have assigned three barcodes for a stock. If we would like to se
 please notice that in every case we selected the same stock but different unit and names.
 
 ### A special case for searching with barcode
-If you would like to enter the same barcode more than one, you can do this once by typing `number x` just before you read barcode. With this way, you can read a barcode only once instead of many. The number of the stock will automaticly be reduced or increased by the `number` you typed.
+If you would like to enter the same barcode more than one, you can do this once by typing `number x` just before you read barcode. With this way, you can read a barcode only once instead of many. The number of the stock will automatically be reduced or increased by the `number` you typed.
 
 Let's say you want to input/output 7 piece of a stock with the barcode 89614532. The input/output number will be 7 if you type `7x` just before read the barcode. And the barcode field will look like `7x89614532`.
 
 ### Other fields
 
-    Pirim Oranı : Satıcılarınıza sattıkları ürünlere göre pirim vermek istiyorsanız bu alanı kullanabilirsiniz.
-    Limitler : Bir stoğun bulundurma maliyetlerini düşürmek için alım ve satım miktarlarına bu alanlar yardımı ile sınırlama getirebilrisiniz. Limitleme işleminin yapılabilmesi için Genel>Profil Tanımları::Stok tabından Limit Kontrolü değerini değiştirebilirsiniz.
-    Limit Kontrolü aktif hale getirirseniz ekstra denetimler ve veritabanı sorguları olacağı için sisteminizde biraz yavaşlama yaşarsınız!
+* Prim Rate : You can use this field to define the prim rate of this stock. With this field, you can calculate the prim amount over sales done by sales persons.
+* Limits : You can limit the number of your sales or purchases on this stock by using this fields. In order to limit any stock, you first need to change `Limit Control` value in General menu::Profiles item::Stock tab.
 
-Stok Fişleri
+_Please Note_: If you activate `Limit Control`, you will probably experience slowness because of extra controls and queries run on database!
 
-Stok Fişleri altı kısımdan oluşmaktadır.
+## Stock Receipts
 
-    Stok girişi yapmak istediğinizde Stok Giriş Fişi kısmını,
-    Stok çıkışı yapmak istediğinizde Stok Çıkış Fişi kısmını,
-    Stok çıkışının iadesini yapmak istediğinizde Stok Çıkış İade Fişi kısmını (bu fişi kullanırsanız depoya giriş işlemi yansıyacaktır),
-    Stok girişinin iadesini yapmak istediğinizde Stok Giriş İade Fişi kısmını (bu fişi kullanırsanız depodan çıkış işlemi olacaktır),
-    Stoklarınızı iki deponuz arasında transfer etmek istediğinizde Transfer Fişi kısmını,
-    Daha önceden var olan stok miktarlarını ilk kullanımda sisteme aktarmak için de Stok Açılış Fişi kısmını kullanırsınız.
+Stock receipts consist of six sections
 
-Stok fişlerindeki tablolu giriş hakkında detaylı bilgi için
-kısmına, kaydettiğiniz stok fişlerini yazdırma hakkında detaylı bilgi için de
+* _Stock Input Receipt_, for input new stocks
+* _Stock Output Receipt_, for output existing stocks
+* _Stock Return Input Receipt_, for returning of Stock Input Receipts
+* _Stock Return Output Receipt_, for returning of Stock Output Receipts
+* _Transfer Receipt_, for transferring stocks from one depot to another
+* _Stock Opening Receipt_, for initial input of our stocks you already have
 
-kısmına bakabilirsiniz.
+Find out more about Stock Tables please refer to [Stock Tables](https://github.com/seyhanp/seyhan/wiki/stock-tables) and how to print your receipts out over a printer please refer to [Document Printing](https://github.com/seyhanp/seyhan/wiki/document-printing) 
 
-Fiş Kaynakları
+## Receipt Sources
+You can use this section if you want to group your stock transaction by their sources. Also, you can gain more control over your stock transactions by specifying `Receipt Source` to be used in which type of receipts. In addition this, you can exclude those receipts, like transfer and consignee, from cost calculations.
 
-Stok hareketlerinizi işlem türüne göre guruplamak isterseniz bu kısmı kullanabilirsiniz. Fiş Kaynakları'nın hangi tür fişlerde kullanılabileceğini belirleyerek de daha fazla kontrol sağlayabilirsiniz. Ayrıca (bu işlem kaynağını kullanan) fişlerin maliyet hesaplamalarına yansıyıp yansımayacağını da belirleyebilirsiniz (devir, konsinye, transfer ... fişleri).
-Basit Tanımlar
+### Simple Definitions
+It is common that each organization may define their stock cards in different ways. And, these differences can be seen mostly in `Additional Info` fileds. You can add or delete these additional info fields to/from Admin>Extra Fields>Stock Fields menu. In your first installation, the definitions like Group, Brand, Model... are exist by default.
 
-    Her işletmenin stok kartlarını tutma yönteminde bazı farklılıklar olabilir. Bu farklılıklar daha çok Ek Bilgi girişlerinde ortaya çıkar. Firmadan firmaya değişiklik gösteren bu ek bilgileri Admin>Ekstra Alanlar>Stok Alanları menüsünden ekleyip çıkarabilirsiniz. İlk kurulumda Stok kartları için Gurup, Marka, Model, Raf... gibi tanımlar hazır olarak gelir.
-    Kategori Tanımları ile stoklarınızı kategorilere ayırıp rapor ve listelerde daha fazla kontrol sağlayabilirsiniz. Stok kategorileri basamaklı olarak tanımlanabilir. Bir kategori başka bir kategorinin altında ya da üstünde olabilir.
-    En az bir depo tanımlı olmak zorundadır, stok hareketlerinin tamamı depo tanımı üzerine yapılır.
+You can gain more control over reports and lists by defining categories to classify your stocks. Stock categories can be defined as cascaded. A category can be parent/child of another category.
+
+You must have at least a depot definition, all stock transactions are done over a depot.
+
     Birim Tanımları
 
     Stok hareketlerini birimli yapabilmek için Birim Tanımları kısmını kullanırsınız. Her stoğun en az bir tane birimi olmak zorundadır. Bir stoğun tüm hareketleri birinci birimine göre olur yani rapor, liste ve analizler birinci birimden hesaplanır. Bu yüzden birinci birim alanına stoğun herzaman kullanılan birimini yazmanız doğru olacaktır.
