@@ -1,4 +1,4 @@
-# Welcome to the seyhan wiki!
+# Welcome to the seyhan wiki pages!
 
 seyhan is an ERP project for small and middle sized businesses.
 
