@@ -3,8 +3,8 @@
 seyhan is an ERP project for small and middle sized businesses.
 
 ## How to install
-[For users](https://github.com/seyhanp/seyhan/wiki/EU_Install)<br/>
-[For developers](https://github.com/seyhanp/seyhan/wiki/DEV_Install)
+[For users](https://github.com/seyhanp/seyhan/wiki/eu-install)<br/>
+[For developers](https://github.com/seyhanp/seyhan/wiki/dev-install)
 
 ### Features
 * Operating System independent<br/>
