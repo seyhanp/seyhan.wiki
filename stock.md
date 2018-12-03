@@ -43,7 +43,7 @@ In this way, we have assigned three barcodes for a stock. If we would like to se
 
 please notice that in every case we selected the same stock but different unit and names.
 
-### A special case for searching with barcode
+### A special case for searching by barcode
 If you would like to enter the same barcode more than one, you can do this once by typing `number x` just before you read barcode. With this way, you can read a barcode only once instead of many. The number of the stock will automatically be reduced or increased by the `number` you typed.
 
 Let's say you want to input/output 7 piece of a stock with the barcode 89614532. The input/output number will be 7 if you type `7x` just before read the barcode. And the barcode field will look like `7x89614532`.
@@ -68,7 +68,7 @@ Stock receipts consist of six sections
 
 Find out more about Stock Tables please refer to [Stock Tables](https://github.com/seyhanp/seyhan/wiki/stock-tables) and how to print your receipts out over a printer please refer to [Document Printing](https://github.com/seyhanp/seyhan/wiki/document-printing) 
 
-## Receipt Sources
+### Receipt Sources
 You can use this section if you want to group your stock transaction by their sources. Also, you can gain more control over your stock transactions by specifying `Receipt Source` to be used in which type of receipts. In addition this, you can exclude those receipts, like transfer and consignee, from cost calculations.
 
 ### Simple Definitions
@@ -76,28 +76,34 @@ It is common that each organization may define their stock cards in different wa
 
 You can gain more control over reports and lists by defining categories to classify your stocks. Stock categories can be defined as cascaded. A category can be parent/child of another category.
 
-You must have at least a depot definition, all stock transactions are done over a depot.
+You must have at least a depot definition, all stock transactions can be done over a depot.
 
-    Birim Tanımları
+### Unit Definition
+Every stock card should have at least one unit definition in order to be sold or bought. All the transactions of a stock is processed by its primary unit definition, i.e. reports, lists and analyses are calculated over the primary unit. So, you need to set the base (you mostly buy and/or sell the stock with this unit) definition as the primary unit.
 
-    Stok hareketlerini birimli yapabilmek için Birim Tanımları kısmını kullanırsınız. Her stoğun en az bir tane birimi olmak zorundadır. Bir stoğun tüm hareketleri birinci birimine göre olur yani rapor, liste ve analizler birinci birimden hesaplanır. Bu yüzden birinci birim alanına stoğun herzaman kullanılan birimini yazmanız doğru olacaktır.
+_Please Note_:
+If you always sell a product in a `Package`, you should not define `Piece` as a unit since it would not be used.
 
-    Dikkat; 6'lı soda alım-satımı yapan bir firmada hiçbir zaman 1 Adet soda satışı olmayacaksa, stok kartını tanıtırken birinci birim olarak Adet yerine Paket kullanmalıdır.
+_Unit Factors_: Stock units calculations are always based on the primary unit. This can be understood better with an example:
+Let's say we buy/sell soda. And a parcel of soda consists of 12 pieces and a package has 6 and also we buy/sell this product in piece. Unit Factors should be like that Factor 1 = 6 (Piece), Factor 2 = 12 (Piece)
 
-    Stok tanımındaki Birimi Katsayıları : Ürün birimleri her zaman birinci birime göre katsayı alırlar. Birinci birimi Adet olan bir ürünün Paketinde 6 Adet, Kolisinde de 5 Paket varsa, Katsayılar şu şekilde olmalıdır: Katsayı 1 = 6 (Adet), Katsayı 2 = 30 (Adet)
+### Other Operations
 
-Diğer İşlemler
+#### Cost Calculations
+Some operations such as Stock Inventory Report, Profit/Loss Report and Stock Transfer Receipts are done by cost calculations. Before getting these type of reports, you have to do cost calculations. You can make five different costings calculated;
 
-Maliyet Hesaplamaları
-Stok Envanter, Kar/Zarar Raporu ve Stok Devir Fişi gibi bazı yerler maliyet hesaplamaları üzerine hareket ederler. Bu gibi yerlerde işlem yapmadan (rapor almadan) önce mutlaka bu kısımdan maliyetlendirme yapılmış olması gerekir. Beş farklı maliyetlendirme yapabilirsiniz;
+* Common Average
+This value is calculated by finding total unit purchase prices of a sold product and dividing this value by total number of the product.
+* Weighted Mean
+In this calculation, first of all, the purchasing value is found. The calculation is done like that each purchasing numbers of a product is multiplied by their unit prices. Then, the costing is calculated by dividing the purchasing value by total number of the product.
+* Moving Average
+In the case of new purchase or sale, the average unit cost of each product in stock is calculated. In this way, we can found, in each transaction, the costing value of stocks. And also, we can learn, in each sale transaction, the average costing value of sold products and total costing value.
+* FIFO (First Input First Output)
+With the assumption of that first input products are sold firstly, the cost of goods sold is found by calculating over their first input costs.
+* LIFO (Last Input First Output)
+With the assumption of that last input products are sold firstly, the cost of goods sold is found by calculating over their last input costs.
 
-    Basit Ortalama : Satın alınan malların birim alış fiyatlarının toplanarak, toplam miktarlarına bölünmesiyle bulunur.
-    Ağırlıklı Ortalama : Satın alınan mal miktarı ile birim fiyatı çarpılarak miktarlara göre ağırlık verilir. Mal miktarları ile birim fiyatları çarpımı olan mal alış değerleri toplamının alınan toplam mal miktarına bölünmesiyle bulunur.
-    Hareketli Ortalama : Her yeni alış ve satış durumunda işletmede bulunan mal mevcutlarının ortalama birim maliyeti hesaplanır. Böylece, her yeni işlemde mevcut mal stoklarının maliyet değeri ve her satış işleminde satılan malın ortalama birim maliyeti ve toplam maliyet değeri bulunur.
-    FIFO : İlk alınan malların ilk satılacakları varsayımı üzerine, satılan malların maliyeti ilk giriş maliyetinden hesaplanarak bulunur.
-    LIFO : Son alınan malların ilk satılacakları varsayımı üzerine, satılan malların maliyeti son giriş maliyetinden hesaplanarak bulunur.
-
-Maliyet Faktörleri
+### Maliyet Faktörleri
 Stok ve Fatura girişlerinizde alınan-satılan mallar için fazladan maliyet, indirim ya da vergi (kargo, hamaliye, özel indirimler... gibi) oluşuyorsa ve bunları mallarınızın kar/zarar hesaplamalarında kullanacaksanız bu faktörleri buradan tanımlayabilirsiniz. Faktörleri tanımlarken kullanacağınız alanlar;
 
     Hesaplama : Dahil veya Hariç olabilir. Dahil olması durumunda, bu faktörün toplam mal bedeli içerisinde olduğu kabul edilir. KDV dahil/hariç hesaplaması gibi işlem görür.
