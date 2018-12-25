@@ -1,23 +1,23 @@
-# Stock Module
+# Stok Modülü
+Alım-Satımı yapılan ticari malların takip edildiği modüldür.
 
-You can define your stock cards and also track your goods' transactions with the help of this module.
+## Stok Kartları
+Hareketlerini takip etmek istediğiniz ticari mallarınızın detaylı olarak tanımlandığı kısımdır. Her stoğun benzersiz (tekil) bir Stok Kodu ve Adı olabilir.
 
-## Stock Cards
-In this section, You can define your goods and services in detail. Each stock card must have a unique name and code.
+### Kodlama
+Kodlama sisteminiz belirli bir düzende artıyorsa `Stok Kodu` alanının yanında bulunan buton ile son kullanılan kod değerinin bir fazlasını bulabilirsiniz.
 
-### Coding Standards
-If you have a specifically increasing coding pattern, you can find the next possible code value by clicking the button next to `Stock Code` input. When you click the button, the code value;<br/>
-* will be empty, if this is your first stock definition
-* will be `00124`, with the assumption of that the last recorded stock has a code like `00123`
-* will be `TM.123` even if you type only two characters `TM`, with the assumption of that the last recorded stock has a code like `TM.123`
+* Daha önceden eklenmiş herhangi bir kayıt yoksa boş gelecektir.
+* Kayıtlı son kod değerinin `00123` olduğunu varsayarak; Stok Kodu alanını boş bırakıp bu butona basarsanız yeni elde edeceğiniz kod `00124` olacaktır.
+* Kayıtlı son kod değerinin `TM.123` olduğunu varsayarak; Stok Kodu alanına `TM` yazıp bu butona basarsanız yeni elde edeceğiniz kod `TM.124` olacaktır.
 
-### Barcodes
-You do not need to do anything special to work with barcodes. Each stock card can have multiple barcodes, and one of those barcodes will be considered as the primary barcode. You can specify it by entering the value in to Barcode field which is located under Stock Name field. In addition, you can link as many as barcodes you want to the stock card by clicking Barcode tab which is located in bottom. <br/>
-Barcode values you will define must be unique, a barcode which is used for another stock card cannot be associated with any stock. The meanings of the columns in Barcode tab;
-* _Barcode_ : Barcode value.
-* _Prefix_ : This filed is used for adding given characters just beginning of the product's name when this barcode is read in Stock receipts.
-* _Postfix_ : This filed is used for adding given characters just ending of the product's name when this barcode is read in Stock receipts.
-* _Unit No_ : You can use this when you need to use a different unit value when this barcode is read in Stock receipts.
+### Barkodlar
+Barkodlu çalışabilmek için herhangi bir özel işlem yapmanız gerekmez. Her stok kartı biri ana olmak üzere ve pek çok barkoda sahip olabilir. Stok Adı alının altında bulunan Barkod alanını kullanarak stoğun birincil barkodunu tanımlayabilirsiniz. Bununla beraber alt kısımda bulunan Barkod tabından da, istediğiniz kadar barkodu stoğunuzla ilişkilendirebilirsiniz. Stoğunuza bağlayacağınız barkodlar tekil olmalıdır, daha önceden kullanılan bir barkod başka bir kart için kullanılamaz. Barkod tabındaki kolonların görevleri;
+
+* _Barkod_ : Ürünün barkodu.
+* _Ön Ek_ : Stok fişlerinde bu barkod kullanılarak seçilen ürünün adının önüne gelmesini istediğiniz ön ek için bu alanı kullanabilirsiniz.
+* _Son Ek_ : Stok fişlerinde seçilen ürünün adının sonuna gelmesini istediğiniz son ek için bu alanı kullanabilirsiniz.
+* _Birim No_ : Yine stok fişlerinde seçilen ürünün farklı bir birimden işlem görmesi için bu alanı kullanabilirsiniz.
 
 In order to understand better the Barcode table, let's assume that we define a new stock card and the followings are the values we input:
 
