@@ -10,7 +10,7 @@ Kurulum işlemi için öncelikle sisteminiz Java JDK 8 ya da sonrası bir sürü
 
 İndirdiğiniz seyhan.zip dosyasını bilgisayarınızın herhangi bir dizinine açın. Bu dizinde bulunan (windows için) start.bat (diğer sistemler için) start.sh dosyasını çalıştırın. Tarayıcınızdan http://localhost:9000 yazdıktan sonra gelen login formunda kullanıcı : `super`, şifre : `1234` yazın, hepsi bu.
 
-seyhan-pserver projesi hakkında detaylı bilgi için [şuraya](https://github.com/seyhanp/seyhan/wiki/printing) bakabilirsiniz. Ayrıca özel kurulum ve daha fazlası için de [belgeler](https://github.com/seyhanp/seyhan/wiki) kısmına bakabilirsiniz.
+seyhan-pserver projesi hakkında detaylı bilgi için [şuraya](https://github.com/seyhanp/seyhan/wiki/printing) bakabilirsiniz.
 
 Kurulum zip dosyasıdır ve içerisinde herhangi bir exe dosya bulunmamaktadır, virüs uyarısı alırsanız dikkate almayınız. Ayrıca, programı kaldırmak için yapmanız gereken tek şey, açtığınız dizini silemektir. 
 
@@ -90,6 +90,4 @@ Tüm özelliklerini kullanarak tam anlamıyla test edilmesini sağlayabilirsiniz
 ERP konusunda bilgiliyseniz tavsiyelerde bulunabilirsiniz. Forum kısmını kullanarak topluluğa destek olabilirsiniz. Belgelendirmeye yardımcı olabilirsiniz. Bağışta bulunabilirsiniz.
 
 ### Ayrıca
-seyhan hakkında daha detaylı bilgi için [belgeler kısmına](https://github.com/seyhanp/seyhan/wiki) bakabilirsiniz.
-
 Geliştiricilere (ve seyhan kullanıcılarına) doğrudan iletmek istediğiniz tüm soru, hata bildirimleri ve talepleriniz için [topluluk sayfalarını](https://groups.google.com/d/forum/seyhanp) kullanabilirsiniz.
