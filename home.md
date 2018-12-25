@@ -6,11 +6,11 @@ seyhan projesini ücretsiz olarak indirebilirsiniz. Herhangi bir süre veya kull
 
 ### Basit kurulum
 
-Kurulum işlemi için öncelikle sisteminiz Java JDK 8 ya da sonrası bir sürümün kurulu olması gerekiyor. Kurulu değilse [Kurulum Adımları](https://github.com/seyhanp/seyhan/wiki/install) nasıl kuracağınızı öğrenebilirsiniz.
+Kurulum işlemi için öncelikle sisteminiz Java JDK 8 ya da sonrası bir sürümün kurulu olması gerekiyor. Kurulu değilse [Kurulum Adımları](install) nasıl kuracağınızı öğrenebilirsiniz.
 
 İndirdiğiniz seyhan.zip dosyasını bilgisayarınızın herhangi bir dizinine açın. Bu dizinde bulunan (windows için) start.bat (diğer sistemler için) start.sh dosyasını çalıştırın. Tarayıcınızdan http://localhost:9000 yazdıktan sonra gelen login formunda kullanıcı : `super`, şifre : `1234` yazın, hepsi bu.
 
-seyhan-pserver projesi hakkında detaylı bilgi için [şuraya](https://github.com/seyhanp/seyhan/wiki/printing) bakabilirsiniz.
+seyhan-pserver projesi hakkında detaylı bilgi için [şuraya](printing) bakabilirsiniz.
 
 Kurulum zip dosyasıdır ve içerisinde herhangi bir exe dosya bulunmamaktadır, virüs uyarısı alırsanız dikkate almayınız. Ayrıca, programı kaldırmak için yapmanız gereken tek şey, açtığınız dizini silemektir. 
 
@@ -27,7 +27,7 @@ Kurulum zip dosyasıdır ve içerisinde herhangi bir exe dosya bulunmamaktadır,
 * Herhangi bir kısıtlaması var mı, ilerde olabilir mi?
 * Ücretli servis desteği alınabilir mi?
 
-gibi sık sorulan sorulara [şuradan bakabilirsiniz](https://github.com/seyhanp/seyhan/wiki/faq).
+gibi sık sorulan sorulara [şuradan bakabilirsiniz](faq).
 
 ### Özellikleri
 
