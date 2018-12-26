@@ -87,3 +87,15 @@ Dosya sisteminizde bulunan ve daha önceden dışa akatrmış olduğunuz belge t
 ### Gelişmiş belge basımları için Yazdırma Servisi
 
 Yazıcılarnız ile kullandığınız bilgisayarlarınız farklı ağlarda (ülke, şehir ya da bina gibi) bulunuyorsa Yazdırma Servisini kullanarak belgelerinizi bastırabilirsiniz. Detaylı bilgi için [Yazdırma Servisi](pservice) kısmına bakabilirsiniz.
+
+
+### Hazır belge tasarımları
+
+Sıfırdan belge tasarlamak ilk kullanım için zorlayıcı olabilir. Bu sorunu yaşamamanız için aşağıda bulunan ve size uygun olan hazır belge tasarımlarından birini indirip kendi sisteminize aktardıktan sonra düzenleyerek kullanabilirsiniz.
+
+Örnek 1: [Stok Çıkış Fişi](sample_doc_1) <br/>
+Örnek 2: [Satış Faturası (Basit)](sample_doc_2) <br/>
+Örnek 3: [Satış Faturası (Kur tablolu)](sample_doc_3) <br/>
+Örnek 4: [Satış Faturası (KDV dağılım tablolu)](sample_doc_4) <br/>
+Örnek 5: [Cari Borç Dekontu](sample_doc_5) <br/>
+Örnek 6: [Firma Çek Çıkış Bordrosu](sample_doc_6) <br/>
