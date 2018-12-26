@@ -8,6 +8,8 @@ seyhan projesini ücretsiz olarak indirebilirsiniz. Herhangi bir süre veya kull
 
 Kurulum işlemi için öncelikle sisteminiz Java JDK 8 ya da sonrası bir sürümün kurulu olması gerekiyor. Kurulu değilse [Kurulum Adımları](install) nasıl kuracağınızı öğrenebilirsiniz.
 
+Bir yazılımcı olarak kurup denemeler yapmak istiyorsanız [Developer Kurulum Adımları](install-dev) kısmından neler yapmanız gerektiğini öğrenebilirsiniz.
+
 İndirdiğiniz seyhan.zip dosyasını bilgisayarınızın herhangi bir dizinine açın. Bu dizinde bulunan (windows için) start.bat (diğer sistemler için) start.sh dosyasını çalıştırın. Tarayıcınızdan http://localhost:9000 yazdıktan sonra gelen login formunda kullanıcı : `super`, şifre : `1234` yazın, hepsi bu.
 
 seyhan-pserver projesi hakkında detaylı bilgi için [şuraya](printing) bakabilirsiniz.
