@@ -88,12 +88,12 @@ Dosya sisteminizde bulunan ve daha önceden dışa akatrmış olduğunuz belge t
 
 Sıfırdan belge tasarlamak ilk kullanım için zorlayıcı olabilir. Bu sorunu yaşamamanız için aşağıda bulunan ve size uygun olan hazır belge tasarımlarından birini indirip kendi sisteminize aktardıktan sonra düzenleyerek kullanabilirsiniz.
 
-Örnek 1: [Stok Çıkış Fişi](sample_doc_01) <br/>
-Örnek 2: [Satış Faturası (Basit)](sample_doc_02) <br/>
-Örnek 3: [Satış Faturası (Kur tablolu)](sample_doc_03) <br/>
-Örnek 4: [Satış Faturası (KDV dağılım tablolu)](sample_doc_04) <br/>
-Örnek 5: [Cari Borç Dekontu](sample_doc_05) <br/>
-Örnek 6: [Firma Çek Çıkış Bordrosu](sample_doc_06)
+Örnek 1: [Stok Çıkış Fişi](sample doc 01) <br/>
+Örnek 2: [Satış Faturası (Basit)](sample doc 02) <br/>
+Örnek 3: [Satış Faturası (Kur tablolu)](sample doc 03) <br/>
+Örnek 4: [Satış Faturası (KDV dağılım tablolu)](sample doc 04) <br/>
+Örnek 5: [Cari Borç Dekontu](sample doc 05) <br/>
+Örnek 6: [Firma Çek Çıkış Bordrosu](sample doc 06)
 
 ### Gelişmiş belge basımları için Yazdırma Servisi
 
