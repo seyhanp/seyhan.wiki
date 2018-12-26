@@ -71,7 +71,7 @@ seyhan-x.x.x.zip dosyasını sisteminizde uygun olan bir yere açın. Daha sonra
 
 #### Çalışmak istediğiniz veritabanı için;
 
-**seyhan** demo ve test işlemleri için ilk kullanımda H2 veritabanı ile gelir. Testlerinizi bitirdikten sonra mysql, postgresql ya da ms-sqlserver veritabanlarından birini kullanmanız önerilir. Daha detaylı bilgili için [Veritabanı İşlemleri](#/others/database) kısmına bakabilirsiniz.
+**seyhan** demo ve test işlemleri için ilk kullanımda H2 veritabanı ile gelir. Testlerinizi bitirdikten sonra mysql, postgresql ya da ms-sqlserver veritabanlarından birini kullanmanız önerilir. Daha detaylı bilgili için [Veritabanı İşlemleri](database) kısmına bakabilirsiniz.
 
 #### Farklı linux işletim sistemlerinde yaşanabilecek font sorunu;
 
