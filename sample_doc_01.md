@@ -2,6 +2,10 @@
 
 Aşağıdaki örnek tasarımı indirmek için [bu linki tıklayınız](http://seyhanp.github.io/seyhan/downloads/printing/sample01.json)
 
+**_Lütfen Dikkat_** <br/>
+İndirdiğiniz tasarımı kullanabilmeniz için Admin>Belgeler::Belge Tasarımları menüsünden İçe Aktarmanız gerekir!
+Matbuu form üzerine basım yapacaksanız bölümlerdeki (sayfa başı, sayfa sonu, detay...) `Etiketler?` değerini **HAYIR** yapmanız gerekir! 
+
 Çıktısı
 ``````
    CARI KODU : CHK-002                                           FIŞ NO :      1
