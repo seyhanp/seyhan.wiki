@@ -1,8 +1,8 @@
 ### Stok Çıkış Fişi için örnek belge tasarım
 
-<a href="http://seyhanp.github.io/seyhan/downloads/printing/sample01.json" download>Bu tasarımı indirmek için bu linki tıklayınız!</a>
+Aşağıdaki örnek tasarımı indirmek için [bu linki tıklayınız](http://seyhanp.github.io/seyhan/downloads/printing/sample01.json)
 
-#### Çıktısı
+Çıktısı
 ``````
    CARI KODU : CHK-002                                           FIŞ NO :      1
          ADI : ATILGAN BİSİKLET MAĞAZASI                          TARIH : 06/12/2014 07:21:31
