@@ -67,7 +67,7 @@ Java JDK 8+ kurulu olan bir bilgisayarda sadece zip dosyasını herhangi bir diz
 | [_**Kasa**_](safe)      | Nakit para giriş ve çıkışların para birimi bazında izlendiği modüldür. Farklı para birimleri ve kıymetli madenler farklı kasa tanımları altında tutulabilir. |
 | [_**Banka**_](bank)     | Banka hesap hareketlerinin izlendiği modüldür. |
 | [_**Çek/Senet**_](cheque) | Firma ve Müşterilere ait Çek ve Senet hareketlerinin izlendiği modüldür. Raporlarla çek ve senetlerinizin pozisyonu, vade yılı, ayı, günü, cari hesabı... bazında hareket ve dağılımlarını izleyebilirsiniz. |
-| [_**Siparş**_](order)    | Satış öncesi alınan ve verilen siparişlerin izlendiği modüldür. Alınan, Teslim Edilen ve Bekleyen siparişlerinizi Cari hesaplar bazında alabilirsiniz. |
+| [_**Sipariş**_](order)    | Satış öncesi alınan ve verilen siparişlerin izlendiği modüldür. Alınan, Teslim Edilen ve Bekleyen siparişlerinizi Cari hesaplar bazında alabilirsiniz. |
 | [_**İrsaliye**_](waybill)  | Satışı kesinleşmiş olan ticari mallarınızın adrese teslimini yaparken zorunlu olan sevk irsaliyeleri bu modülde izlenir. Günü gelen irsaliyelerinizi otomatik olarak fauralaştırabilirsiniz. |
 | [_**Fatura**_](invoice)  | Alınan ve Kesilen faturaların izlendildiği modüldür. Kullanmadan önce Stok ve Cari modüllerine ait tanımların hazırlanmış olması gerekir. |
 | [_**Genel**_](general)     | Döviz tanımları ve kurları, profiller, özel ve işlem kodları gibi program genelinde kullanılan ortak tanımların yapıldığı modüldür. |
