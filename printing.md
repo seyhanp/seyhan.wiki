@@ -83,3 +83,7 @@ Bu özellik Belge Tasarımları liste formunun alt kısmında bulunur. Tasarlad�
 ### Belgelerin içe aktarılması
 
 Dosya sisteminizde bulunan ve daha önceden dışa akatrmış olduğunuz belge tasarımlarınızı burayı kullanarak içe aktarabilirsiniz. Kullanmak istediğinizde hemen alt kısımda dosya seçim kutucuğu çıkacaktır. Bu kutucuğu kullanmadan kapatmak isterseniz tekrar İçe Aktar butonuna basabilirsiniz.
+
+### Gelişmiş belge basımları için Yazdırma Servisi
+
+Yazıcılarnız ile kullandığınız bilgisayarlarınız farklı ağlarda (ülke, şehir ya da bina gibi) bulunuyorsa Yazdırma Servisini kullanarak belgelerinizi bastırabilirsiniz. Detaylı bilgi için [Yazdırma Servisi](pservice) kısmına bakabilirsiniz.
