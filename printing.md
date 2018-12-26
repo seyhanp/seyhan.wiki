@@ -84,18 +84,17 @@ Bu özellik Belge Tasarımları liste formunun alt kısmında bulunur. Tasarlad�
 
 Dosya sisteminizde bulunan ve daha önceden dışa akatrmış olduğunuz belge tasarımlarınızı burayı kullanarak içe aktarabilirsiniz. Kullanmak istediğinizde hemen alt kısımda dosya seçim kutucuğu çıkacaktır. Bu kutucuğu kullanmadan kapatmak isterseniz tekrar İçe Aktar butonuna basabilirsiniz.
 
-### Gelişmiş belge basımları için Yazdırma Servisi
-
-Yazıcılarnız ile kullandığınız bilgisayarlarınız farklı ağlarda (ülke, şehir ya da bina gibi) bulunuyorsa Yazdırma Servisini kullanarak belgelerinizi bastırabilirsiniz. Detaylı bilgi için [Yazdırma Servisi](pservice) kısmına bakabilirsiniz.
-
-
 ### Hazır belge tasarımları
 
 Sıfırdan belge tasarlamak ilk kullanım için zorlayıcı olabilir. Bu sorunu yaşamamanız için aşağıda bulunan ve size uygun olan hazır belge tasarımlarından birini indirip kendi sisteminize aktardıktan sonra düzenleyerek kullanabilirsiniz.
 
-Örnek 1: [Stok Çıkış Fişi](sample_doc_1) <br/>
-Örnek 2: [Satış Faturası (Basit)](sample_doc_2) <br/>
-Örnek 3: [Satış Faturası (Kur tablolu)](sample_doc_3) <br/>
-Örnek 4: [Satış Faturası (KDV dağılım tablolu)](sample_doc_4) <br/>
-Örnek 5: [Cari Borç Dekontu](sample_doc_5) <br/>
-Örnek 6: [Firma Çek Çıkış Bordrosu](sample_doc_6) <br/>
+Örnek 1: [Stok Çıkış Fişi](sample_doc_01) <br/>
+Örnek 2: [Satış Faturası (Basit)](sample_doc_02) <br/>
+Örnek 3: [Satış Faturası (Kur tablolu)](sample_doc_03) <br/>
+Örnek 4: [Satış Faturası (KDV dağılım tablolu)](sample_doc_04) <br/>
+Örnek 5: [Cari Borç Dekontu](sample_doc_05) <br/>
+Örnek 6: [Firma Çek Çıkış Bordrosu](sample_doc_06)
+
+### Gelişmiş belge basımları için Yazdırma Servisi
+
+Yazıcılarnız ile kullandığınız bilgisayarlarınız farklı ağlarda (ülke, şehir ya da bina gibi) bulunuyorsa Yazdırma Servisini kullanarak belgelerinizi bastırabilirsiniz. Detaylı bilgi için [Yazdırma Servisi](pservice) kısmına bakabilirsiniz.
