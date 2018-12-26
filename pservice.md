@@ -56,7 +56,7 @@ Sonunda 's' harfi bulunan anahtarlar için birden fazla değer verilebilir! Kull
 
 ### Çalıştırma
 
-> `$ ./run.sh`		
+`$ ./run.sh`		
 
 dedikten sonra komut satırı sizden kullanıcı adı ve parolanızı ister. Burdaki kullanıcı bilgisi seyhan' da tanımlı kullanıcılardan birisi olabilir!
 
