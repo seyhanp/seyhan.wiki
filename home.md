@@ -62,16 +62,16 @@ Java JDK 8+ kurulu olan bir bilgisayarda sadece zip dosyasını herhangi bir diz
 
 | | |
 |-|-|
-| _**Stok**_      | İşletmenizde alım-satımını yaptığınız ticari mallarınızın dönemsel olarak giriş, çıkış ve bakiyeleri ile bu işlemlerden doğan kar veya zararınızı bu modül yardımı ile izleyebilirsiniz. |
-| _**Cari**_      | Alıcı ve Satıcılara ait devam eden borç, alacak ve bakiyelerin para birimi bazında izlendiği modüldür. Diğer modüller için ana modül konumundadır. |
-| _**Kasa**_      | Nakit para giriş ve çıkışların para birimi bazında izlendiği modüldür. Farklı para birimleri ve kıymetli madenler farklı kasa tanımları altında tutulabilir. |
-| _**Banka**_     | Banka hesap hareketlerinin izlendiği modüldür. |
-| _**Çek/Senet**_ | Firma ve Müşterilere ait Çek ve Senet hareketlerinin izlendiği modüldür. Raporlarla çek ve senetlerinizin pozisyonu, vade yılı, ayı, günü, cari hesabı... bazında hareket ve dağılımlarını izleyebilirsiniz. |
-| _**Siparş**_    | Satış öncesi alınan ve verilen siparişlerin izlendiği modüldür. Alınan, Teslim Edilen ve Bekleyen siparişlerinizi Cari hesaplar bazında alabilirsiniz. |
-| _**İrsaliye**_  | Satışı kesinleşmiş olan ticari mallarınızın adrese teslimini yaparken zorunlu olan sevk irsaliyeleri bu modülde izlenir. Günü gelen irsaliyelerinizi otomatik olarak fauralaştırabilirsiniz. |
-| _**Fatura**_  | Alınan ve Kesilen faturaların izlendildiği modüldür. Kullanmadan önce Stok ve Cari modüllerine ait tanımların hazırlanmış olması gerekir. |
-| _**Genel**_     | Döviz tanımları ve kurları, profiller, özel ve işlem kodları gibi program genelinde kullanılan ortak tanımların yapıldığı modüldür. |
-| _**Admin**_     | Kullanıcı tanımları ve yetkileri, firma tanımları ve işlemleri, belge tasarımları... gibi kullanıcı ve modüllerden bağımsız işlemlerin yapıldığı modülüdür. |
+| [_**Stok**_](stock)      | İşletmenizde alım-satımını yaptığınız ticari mallarınızın dönemsel olarak giriş, çıkış ve bakiyeleri ile bu işlemlerden doğan kar veya zararınızı bu modül yardımı ile izleyebilirsiniz. |
+| [_**Cari**_](contact)      | Alıcı ve Satıcılara ait devam eden borç, alacak ve bakiyelerin para birimi bazında izlendiği modüldür. Diğer modüller için ana modül konumundadır. |
+| [_**Kasa**_](safe)      | Nakit para giriş ve çıkışların para birimi bazında izlendiği modüldür. Farklı para birimleri ve kıymetli madenler farklı kasa tanımları altında tutulabilir. |
+| [_**Banka**_](bank)     | Banka hesap hareketlerinin izlendiği modüldür. |
+| [_**Çek/Senet**_](cheque) | Firma ve Müşterilere ait Çek ve Senet hareketlerinin izlendiği modüldür. Raporlarla çek ve senetlerinizin pozisyonu, vade yılı, ayı, günü, cari hesabı... bazında hareket ve dağılımlarını izleyebilirsiniz. |
+| [_**Siparş**_](order)    | Satış öncesi alınan ve verilen siparişlerin izlendiği modüldür. Alınan, Teslim Edilen ve Bekleyen siparişlerinizi Cari hesaplar bazında alabilirsiniz. |
+| [_**İrsaliye**_](waybill)  | Satışı kesinleşmiş olan ticari mallarınızın adrese teslimini yaparken zorunlu olan sevk irsaliyeleri bu modülde izlenir. Günü gelen irsaliyelerinizi otomatik olarak fauralaştırabilirsiniz. |
+| [_**Fatura**_](invoice)  | Alınan ve Kesilen faturaların izlendildiği modüldür. Kullanmadan önce Stok ve Cari modüllerine ait tanımların hazırlanmış olması gerekir. |
+| [_**Genel**_](general)     | Döviz tanımları ve kurları, profiller, özel ve işlem kodları gibi program genelinde kullanılan ortak tanımların yapıldığı modüldür. |
+| [_**Admin**_](admin)     | Kullanıcı tanımları ve yetkileri, firma tanımları ve işlemleri, belge tasarımları... gibi kullanıcı ve modüllerden bağımsız işlemlerin yapıldığı modülüdür. |
 
 ### Destekleyin
 
