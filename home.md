@@ -59,8 +59,7 @@ Arayüz ve raporlarınızda farklı dil seçneğini kullanabilirsiniz. Şuan iç
 Java JDK 8+ kurulu olan bir bilgisayarda sadece zip dosyasını herhangi bir dizine açıp hemen kullanmaya başlayabilirsiniz. Sahip olduğu tema ve form tasarımlarıyla kullanıcı dostu arayüzlere sahiptir.
 
 ### Modülleri
-
-| | |
+| Modül | Açıklama |
 |-|-|
 | [_**Stok**_](stock)      | İşletmenizde alım-satımını yaptığınız ticari mallarınızın dönemsel olarak giriş, çıkış ve bakiyeleri ile bu işlemlerden doğan kar veya zararınızı bu modül yardımı ile izleyebilirsiniz. |
 | [_**Cari**_](contact)      | Alıcı ve Satıcılara ait devam eden borç, alacak ve bakiyelerin para birimi bazında izlendiği modüldür. Diğer modüller için ana modül konumundadır. |
