@@ -1,6 +1,6 @@
 ### Stok Çıkış Fişi için örnek belge tasarım
 
-#### [Bu tasarımı indirmek için bu linki tıklayınız!](downloads/sample01.json)
+#### [Bu tasarımı indirmek için bu linki tıklayınız!](http://seyhanp.github.io/seyhan/downloads/printing/sample01.json)
 
 #### Çıktısı
 ``````
